@@ -1,6 +1,13 @@
 spring:
   application:
     name: yuan-ai-agent
+  profiles:
+    active: local
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: qianwen:1.8b
 server:
   port: 8123
   servlet:
