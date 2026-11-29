@@ -19,7 +19,7 @@ public class LangChainAiInvoke {
         ChatLanguageModel model = OpenAiChatModel.builder()
                 .baseUrl(BASE_URL)
                 .apiKey(TestApiKey.API_KEY)
-                .modelName("qwen3.8-max")
+                .modelName("qwen3.8-max-0902")
                 .build();
 
         String answer = model.chat("我是学生钟天，正在学习这个ai-agent项目");

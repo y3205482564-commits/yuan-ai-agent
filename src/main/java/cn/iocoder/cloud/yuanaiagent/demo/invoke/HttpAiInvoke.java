@@ -19,7 +19,7 @@ public class HttpAiInvoke {
 
     public static void main(String[] args) {
         JSONObject body = new JSONObject();
-        body.set("model", "qwen3.8-max");
+        body.set("model", "qwen4-max");
 
         JSONArray messages = new JSONArray();
         JSONObject system = new JSONObject();

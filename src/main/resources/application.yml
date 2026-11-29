@@ -29,4 +29,7 @@ knife4j:
   enable: true
   setting:
     language: zh_cn
-
+  #笔记里记一句「可开 SimpleLoggerAdvisor debug 看请求；自定义日志 Advisor 了解
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor: debug

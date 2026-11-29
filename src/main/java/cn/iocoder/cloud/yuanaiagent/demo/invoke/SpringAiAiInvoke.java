@@ -22,7 +22,7 @@ public class SpringAiAiInvoke implements CommandLineRunner {
     public void run(String... args) {
         // 显式打开多模态开关；日常跟课可不传图片
         DashScopeChatOptions options = DashScopeChatOptions.builder()
-                .withModel("qwen3.8-max")
+                .withModel("qwen3.8-max-0902")
                 .withMultiModel(true)
                 .build();
 

@@ -28,7 +28,7 @@ public class SdkAiInvoke {
                 "https://llm-bxtuoymbriwv4gzy.cn-beijing.maas.aliyuncs.com/api/v1";
     }
 
-    private static final String MODEL = "qwen3.8-max";
+    private static final String MODEL = "qwen4-max";
 
     public static MultiModalConversationResult callWithMessage()
             throws ApiException, NoApiKeyException, UploadFileException {
